@@ -225,8 +225,15 @@ section { padding: 75px 8%; }
 
 .feature {
   background: #fffdf5;
-  padding: 25px;
-  border-radius: 15px;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
 }
 
 .feature span { font-size: 35px; }
