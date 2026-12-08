@@ -1,0 +1,454 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173c25">
+<meta name="description" content="Mayur Fresh Farms, Vijayapura. Fresh Oyster Mushrooms, Milky Mushrooms and Dry Oyster Mushrooms directly from our farm.">
+<title>Mayur Fresh Farms | Fresh Mushrooms Directly From Our Farm</title>
+
+<style>
+:root {
+  --green: #173c25;
+  --dark: #102d1b;
+  --light: #f8f5e9;
+  --gold: #bd9b45;
+  --text: #253b2b;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+header {
+  background: #fffdf5;
+  padding: 12px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px #00000012;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.logo h2 {
+  color: var(--green);
+  font-family: Georgia, serif;
+  font-size: 21px;
+  letter-spacing: 2px;
+}
+
+.logo p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--green);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+nav a:hover { color: var(--gold); }
+
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: white;
+  padding: 13px 24px;
+  border-radius: 35px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.btn:hover {
+  background: var(--gold);
+  transform: translateY(-2px);
+}
+
+.hero {
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  padding: 65px 8%;
+  background:
+    linear-gradient(90deg, #f8f5e9 0%, #f8f5e9e8 43%, #f8f5e940 100%),
+    url("mushroom-farm-hero.jpg") center/cover;
+}
+
+.hero-content { max-width: 590px; }
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 6vw, 65px);
+  color: var(--green);
+  line-height: 1.15;
+  margin: 15px 0;
+}
+
+.hero h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-style: italic;
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 17px;
+  margin-bottom: 28px;
+}
+
+.tagline {
+  color: var(--green);
+  letter-spacing: 4px;
+  font-weight: bold;
+  margin: 18px 0;
+}
+
+section { padding: 75px 8%; }
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  color: var(--green);
+  font-family: Georgia, serif;
+  font-size: 36px;
+}
+
+.section-title p {
+  color: #71806f;
+  margin-top: 8px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 5px 22px #183c2512;
+  transition: .3s;
+}
+
+.product-card:hover { transform: translateY(-7px); }
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 23px;
+  text-align: center;
+}
+
+.product-info h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  color: var(--green);
+  margin-bottom: 10px;
+}
+
+.product-info p { margin-bottom: 18px; }
+
+.about {
+  background: #eaeedc;
+  text-align: center;
+}
+
+.about-content {
+  max-width: 850px;
+  margin: auto;
+}
+
+.about h2 {
+  color: var(--green);
+  font: bold 38px Georgia, serif;
+  margin-bottom: 20px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.feature {
+  background: #fffdf5;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.feature span { font-size: 35px; }
+
+.feature h3 {
+  color: var(--green);
+  margin: 10px 0;
+}
+
+.contact {
+  background: var(--green);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  font: bold 38px Georgia, serif;
+  margin-bottom: 15px;
+}
+
+.contact p { margin: 10px 0; }
+
+.contact a {
+  color: #f1d58d;
+  text-decoration: none;
+}
+
+.contact .btn {
+  background: #f1d58d;
+  color: var(--green);
+  margin-top: 20px;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 13px;
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 20;
+  background: #20bd63;
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 14px 20px;
+  font-weight: bold;
+  box-shadow: 0 4px 15px #0004;
+}
+
+@media(max-width:850px) {
+  header { justify-content: center; }
+  nav { justify-content: center; gap: 13px; }
+  .hero {
+    background:
+      linear-gradient(#f8f5e9e8, #f8f5e9cc),
+      url("mushroom-farm-hero.jpg") center/cover;
+    min-height: 480px;
+  }
+  .products { grid-template-columns: 1fr 1fr; }
+}
+
+@media(max-width:560px) {
+  header { position: relative; }
+  .logo h2 { font-size: 17px; }
+  .logo img { width: 55px; height: 55px; }
+  nav { gap: 10px; }
+  nav a { font-size: 12px; }
+  .hero { padding: 55px 7%; }
+  section { padding: 55px 6%; }
+  .products, .features { grid-template-columns: 1fr; }
+  .section-title h2, .contact h2 { font-size: 30px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="mayur-fresh-farms-logo.png" alt="Mayur Fresh Farms Logo">
+    <div>
+      <h2>MAYUR FRESH FARMS</h2>
+      <p>ROOTED IN NATURE, GROWING TOMORROW</p>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a class="btn" href="https://wa.me/917022276500">WhatsApp Us</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">WELCOME TO MAYUR FRESH FARMS</div>
+    <h1>Freshness, Straight From Our Farm.</h1>
+    <h2>Nature's Goodness in Every Bite.</h2>
+    <div class="tagline">PURE • NUTRITIOUS • DELICIOUS</div>
+    <p>
+      Discover fresh and delicious mushrooms, grown with care
+      and brought directly from our farm to your home.
+    </p>
+    <a class="btn" href="#products">Explore Our Products →</a>
+  </div>
+</section>
+
+<section id="products">
+  <div class="section-title">
+    <div class="eyebrow">OUR PRODUCTS</div>
+    <h2>Fresh From Our Farm</h2>
+    <p>Explore our selection of mushroom products.</p>
+  </div>
+
+  <div class="products">
+
+    <div class="product-card">
+      <img src="mushroom-farm-hero.jpg" alt="Oyster Mushrooms">
+      <div class="product-info">
+        <h3>Oyster Mushroom</h3>
+        <p>Fresh oyster mushrooms, harvested with care.</p>
+        <a class="btn" href="https://wa.me/917022276500?text=Hello%20Mayur%20Fresh%20Farms%2C%20I%20want%20to%20enquire%20about%20Oyster%20Mushrooms.">Enquire Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="mushroom-farm-hero.jpg" alt="Milky Mushrooms">
+      <div class="product-info">
+        <h3>Milky Mushroom</h3>
+        <p>Discover our milky mushroom selection.</p>
+        <a class="btn" href="https://wa.me/917022276500?text=Hello%20Mayur%20Fresh%20Farms%2C%20I%20want%20to%20enquire%20about%20Milky%20Mushrooms.">Enquire Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="mushroom-farm-hero.jpg" alt="Dry Oyster Mushrooms">
+      <div class="product-info">
+        <h3>Dry Oyster Mushroom</h3>
+        <p>Our dried oyster mushroom product selection.</p>
+        <a class="btn" href="https://wa.me/917022276500?text=Hello%20Mayur%20Fresh%20Farms%2C%20I%20want%20to%20enquire%20about%20Dry%20Oyster%20Mushrooms.">Enquire Now</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-content">
+    <div class="eyebrow">OUR STORY</div>
+    <h2>Rooted in Nature, Growing Tomorrow</h2>
+    <p>
+      Welcome to Mayur Fresh Farms. We are dedicated to
+      bringing mushroom goodness directly from our farm
+      to our customers.
+    </p>
+    <p>
+      Our focus is on quality, freshness and sharing
+      nutritious mushroom products with our community.
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <span>🌱</span>
+        <h3>Farm Fresh</h3>
+        <p>Products directly from our farm.</p>
+      </div>
+      <div class="feature">
+        <span>🍄</span>
+        <h3>Quality Focus</h3>
+        <p>Carefully grown mushroom products.</p>
+      </div>
+      <div class="feature">
+        <span>🤝</span>
+        <h3>Direct Enquiries</h3>
+        <p>Connect directly with our farm.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="eyebrow">GET IN TOUCH</div>
+  <h2>Order Directly From Our Farm</h2>
+  <p>Contact us for product enquiries and orders.</p>
+
+  <p>📞 <a href="tel:+917022276500">+91 7022276500</a></p>
+  <p>📞 <a href="tel:+919353658206">+91 9353658206</a></p>
+  <p>✉️ <a href="mailto:mayurfreshfarms@zohomail.in">mayurfreshfarms@zohomail.in</a></p>
+  <p>📷 <a href="https://instagram.com/mayurfreshfarms" target="_blank" rel="noopener">Instagram: @mayurfreshfarms</a></p>
+
+  <p>
+    📍 Athani Road, Opp Al Ameen Medical College,<br>
+    Sainik Nagar 4th Stage, Vijayapura - 586108.
+  </p>
+
+  <a class="btn" href="https://wa.me/917022276500?text=Hello%20Mayur%20Fresh%20Farms%2C%20I%20would%20like%20to%20place%20an%20order.">
+    Chat With Us on WhatsApp
+  </a>
+</section>
+</main>
+
+<footer>
+  <p><strong>MAYUR FRESH FARMS</strong></p>
+  <p>ROOTED IN NATURE, GROWING TOMORROW</p>
+  <p>© 2026 Mayur Fresh Farms. All Rights Reserved.</p>
+  <p>Vijayapura, Karnataka, India</p>
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/917022276500?text=Hello%20Mayur%20Fresh%20Farms">
+  WhatsApp
+</a>
+
+</body>
+</html>
