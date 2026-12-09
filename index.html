@@ -199,14 +199,18 @@ section { padding: 75px 8%; }
 }
 
 .product-card {
-  background: white;
-  border-radius: 18px;
+  background: #fffdf8;
+  border-radius: 22px;
   overflow: hidden;
-  box-shadow: 0 5px 22px #183c2512;
-  transition: .3s;
+  box-shadow: 0 8px 28px rgba(24, 60, 37, 0.09);
+  border: 1px solid rgba(24, 60, 37, 0.07);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
-.product-card:hover { transform: translateY(-7px); }
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 35px rgba(24, 60, 37, 0.16);
+}
 
 .product-card img {
   width: 100%;
