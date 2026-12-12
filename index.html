@@ -211,7 +211,7 @@ section { padding: 75px 8%; }
 
 .products {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  : repeat(3, 1fr);
   gap: 30px;
 }
 
@@ -541,6 +541,7 @@ footer {
   transition: color 0.3s ease;
 }
 
+
 .footer-links a:hover,
 .footer-contact a:hover {
   color: #e7c875;
@@ -565,7 +566,26 @@ footer {
     padding: 45px 7% 20px;
   }
 }
+
+/* Mobile feature card layout */
+@media screen and (max-width: 768px) {
+  .features {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+    width: 100%;
+  }
+
+  .features .feature {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}
+
 </style>
+
+
   <meta name="google-site-verification" content="iac2Htq5Dk2fW9rF7XJBUSlD6e9cwYA8S8Jk9UEJGuM" />
   
 <script type="application/ld+json">
