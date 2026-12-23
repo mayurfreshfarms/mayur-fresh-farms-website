@@ -665,6 +665,89 @@ footer {
 }
 /* End Farm Gallery */
 
+/* Certifications & Registrations */
+.certifications {
+  background: #eaeedc;
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.certifications-heading {
+  max-width: 750px;
+  margin: 0 auto 40px;
+}
+
+.certifications-heading h2 {
+  color: #173c25;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.certifications-heading p {
+  color: #596658;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.certification-grid {
+  max-width: 950px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.certification-card {
+  background: #fffdf8;
+  padding: 35px 25px;
+  border-radius: 22px;
+  border: 1px solid rgba(24, 60, 37, 0.09);
+  box-shadow: 0 8px 25px rgba(24, 60, 37, 0.08);
+}
+
+.certification-card .cert-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.certification-card h3 {
+  color: #173c25;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.certification-card p {
+  color: #596658;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.certification-number {
+  color: #a47b35;
+  font-weight: bold;
+  font-size: 17px;
+  margin-top: 18px;
+  overflow-wrap: anywhere;
+}
+
+@media screen and (max-width: 600px) {
+  .certifications {
+    padding: 60px 5%;
+  }
+
+  .certifications-heading h2 {
+    font-size: 29px;
+  }
+
+  .certification-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+/* End Certifications */
+
 </style>
 
 
@@ -676,7 +759,7 @@ footer {
   "@type": "LocalBusiness",
   "name": "Mayur Fresh Farms",
   "description": "Mayur Fresh Farms supplies fresh Oyster Mushrooms, Milky Mushrooms and Dry Oyster Mushrooms in Vijayapura, Karnataka.",
-  "url": "https://mayur-fresh-farms-website.pages.dev/",
+  "url": "https://mayurfreshfarms.in/",
   "telephone": "+91 7022276500",
   "email": "mayurfreshfarms@zohomail.in",
   "address": {
@@ -711,11 +794,12 @@ footer {
     </div>
   </div>
 
-  <nav>
+<nav>
   <a href="#home">Home</a>
   <a href="#products">Products</a>
   <a href="#about">About</a>
   <a href="#gallery">Gallery</a>
+  <a href="#certifications">Certifications</a>
   <a href="#contact">Contact</a>
 </nav>
 
@@ -854,6 +938,43 @@ footer {
 </section>
 <!-- End Farm Gallery -->
 
+<!-- Certifications & Registrations -->
+<section class="certifications" id="certifications">
+
+  <div class="certifications-heading">
+    <div class="eyebrow">OUR REGISTRATIONS</div>
+    <h2>Certifications & Registrations</h2>
+    <p>
+      Registered and recognised, reflecting our commitment
+      to responsible business practices.
+    </p>
+  </div>
+
+  <div class="certification-grid">
+
+    <div class="certification-card">
+      <div class="cert-icon">🛡️</div>
+      <h3>FSSAI Registration</h3>
+      <p>Food Safety and Standards Authority of India</p>
+      <div class="certification-number">
+        21226037001156
+      </div>
+    </div>
+
+    <div class="certification-card">
+      <div class="cert-icon">🏅</div>
+      <h3>Udyam Registration</h3>
+      <p>Ministry of Micro, Small and Medium Enterprises</p>
+      <div class="certification-number">
+        UDYAM-KR-07-0074918
+      </div>
+    </div>
+
+  </div>
+
+</section>
+<!-- End Certifications & Registrations -->
+
   <section class="about" id="why-choose">
   <div class="about-content">
     <div class="eyebrow">THE MAYUR FRESH DIFFERENCE</div>
@@ -936,6 +1057,7 @@ footer {
   <a href="#products">Our Products</a>
   <a href="#about">About Us</a>
   <a href="#gallery">Farm Gallery</a>
+  <a href="#certifications">Certifications</a>
   <a href="#why-choose">Why Choose Us</a>
   <a href="#contact">Contact</a>
 </div>
